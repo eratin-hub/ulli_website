@@ -3,53 +3,183 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Dr. Muster - Praxis</title>
+    <meta name="description" content="Dr. Max Muster – Arzt für Allgemeinmedizin in Bruck an der Leitha. Wir nehmen uns Zeit für Sie.">
+    <title>Dr. Max Muster – Allgemeinmedizin</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <header>
-        <h1>Dr. Muster</h1>
-        <p>Allgemeinmedizin</p>
-    </header>
+<!-- ===== Navigation ===== -->
+<header class="site-nav" id="start">
+    <div class="nav-inner">
+        <a href="#start" class="nav-brand">Dr. Max Muster</a>
+        <button class="nav-toggle" aria-label="Menü öffnen" aria-expanded="false">
+            <span></span><span></span><span></span>
+        </button>
+        <nav class="nav-links">
+            <a href="#leistungen">Leistungen</a>
+            <a href="#ordination">Ordination</a>
+            <a href="#curriculum">Curriculum</a>
+            <a href="#bilder">Bilder &amp; Eindrücke</a>
+            <a href="#kontakt" class="nav-cta">Termine</a>
+        </nav>
+    </div>
+</header>
 
-    <nav>
-        <a href="#ueber">Über uns</a>
-        <a href="#oeffnungszeiten">Öffnungszeiten</a>
-        <a href="#kontakt">Kontakt</a>
-    </nav>
+<!-- ===== Hero ===== -->
+<section class="hero">
+    <div class="hero-inner">
+        <p class="hero-eyebrow">Ordination für Allgemeinmedizin</p>
+        <h1>Dr. Max<br>Muster</h1>
+        <div class="pulse-divider" aria-hidden="true">
+            <svg viewBox="0 0 320 40" preserveAspectRatio="none">
+                <path d="M0 20 H90 L105 20 115 6 130 34 142 20 H320" fill="none" stroke="currentColor" stroke-width="2"/>
+            </svg>
+        </div>
+        <p class="hero-sub">Wir nehmen uns Zeit für Sie und Ihre Gesundheit.</p>
+        <div class="hero-facts">
+            <div class="fact">
+                <span class="fact-label">Standort</span>
+                <span class="fact-value">Musterstraße 1, 2460 Bruck/Leitha</span>
+            </div>
+            <div class="fact">
+                <span class="fact-label">Kassen</span>
+                <span class="fact-value">Alle Kassen &amp; privat</span>
+            </div>
+            <div class="fact">
+                <span class="fact-label">Termine</span>
+                <span class="fact-value"><a href="tel:+432162123456">02162 / 123 456</a></span>
+            </div>
+        </div>
+    </div>
+</section>
 
-    <main>
-        <section id="ueber">
-            <h2>Über die Praxis</h2>
-            <p>
-                Willkommen in unserer Ordination. Wir bieten Ihnen eine umfassende
-                medizinische Betreuung in freundlicher und familiärer Atmosphäre.
-            </p>
-        </section>
+<!-- ===== Leistungen ===== -->
+<section class="section" id="leistungen">
+    <div class="section-inner">
+        <h2>Leistungen</h2>
+        <ul class="services">
+            <li>Vorsorgeuntersuchung</li>
+            <li>Hausbesuche</li>
+            <li>Impfungen</li>
+            <li>Labor &amp; Blutabnahme</li>
+            <li>EKG</li>
+            <li>Wundversorgung</li>
+            <li>Infusionstherapie</li>
+            <li>Gesundenuntersuchung</li>
+            <li>Mutter-Kind-Pass</li>
+            <li>Therapiebegleitung</li>
+        </ul>
+    </div>
+</section>
 
-        <section id="oeffnungszeiten">
-            <h2>Öffnungszeiten</h2>
+<!-- ===== Ordination ===== -->
+<section class="section section-alt" id="ordination">
+    <div class="section-inner">
+        <h2>Ordination</h2>
+        <div class="cards">
+            <article class="card">
+                <h3>Wir nehmen uns Zeit für Sie</h3>
+                <p>
+                    Bei uns werden Sie nach modernsten medizinischen Erkenntnissen
+                    behandelt – ohne lange Wartezeiten und in familiärer Atmosphäre.
+                    [Platzhalter: individueller Text der Praxis]
+                </p>
+            </article>
+            <article class="card">
+                <h3>Vorsorge zahlt sich aus</h3>
+                <p>
+                    Eine jährliche Vorsorgeuntersuchung hilft, Risiken früh zu erkennen.
+                    Wir beraten Sie gerne zu Impfungen, Ernährung und Bewegung.
+                    [Platzhalter: individueller Text der Praxis]
+                </p>
+            </article>
+            <article class="card">
+                <h3>So kommen Sie zu uns</h3>
+                <p>
+                    Musterstraße 1, 2460 Bruck an der Leitha.
+                    Erreichbar mit Bahn (S60) und Bus, Parkplätze direkt vor der Ordination.
+                    <a href="#kontakt">Zum Lageplan</a>
+                </p>
+            </article>
+        </div>
+
+        <div class="hours">
+            <h3>Ordinationszeiten</h3>
             <table>
-                <tr><td>Montag</td><td>08:00 - 12:00, 14:00 - 18:00</td></tr>
-                <tr><td>Dienstag</td><td>08:00 - 12:00</td></tr>
-                <tr><td>Mittwoch</td><td>08:00 - 12:00, 14:00 - 18:00</td></tr>
-                <tr><td>Donnerstag</td><td>08:00 - 12:00</td></tr>
-                <tr><td>Freitag</td><td>08:00 - 12:00</td></tr>
+                <tr><td>Montag</td><td>08:00 – 12:00 &amp; 14:00 – 18:00</td></tr>
+                <tr><td>Dienstag</td><td>08:00 – 12:00</td></tr>
+                <tr><td>Mittwoch</td><td>08:00 – 12:00 &amp; 14:00 – 18:00</td></tr>
+                <tr><td>Donnerstag</td><td>08:00 – 12:00</td></tr>
+                <tr><td>Freitag</td><td>08:00 – 12:00</td></tr>
             </table>
-        </section>
+            <p class="hours-note">Termine nach telefonischer Vereinbarung.</p>
+        </div>
+    </div>
+</section>
 
-        <section id="kontakt">
-            <h2>Kontakt</h2>
-            <p>Telefon: +43 2162 123456</p>
-            <p>Email: info@dr-muster.at</p>
-            <p>Adresse: Musterstraße 1, 2460 Bruck an der Leitha</p>
-        </section>
-    </main>
+<!-- ===== Curriculum ===== -->
+<section class="section" id="curriculum">
+    <div class="section-inner">
+        <h2>Curriculum</h2>
+        <div class="curriculum">
+            <div class="portrait placeholder" aria-label="Platzhalter Portraitfoto">
+                <span>Portrait<br>Platzhalter</span>
+            </div>
+            <table class="cv-table">
+                <tr><td>Jun 05</td><td>Medizinische Universität Wien – Studium der Humanmedizin</td></tr>
+                <tr><td>05 – 08</td><td>Turnusausbildung, Landesklinikum [Platzhalter]</td></tr>
+                <tr><td>08 – 12</td><td>Ausbildung zum Arzt für Allgemeinmedizin</td></tr>
+                <tr><td>12 – 15</td><td>Notarztdiplom, Fortbildungen [Platzhalter]</td></tr>
+                <tr><td>seit 15</td><td>Eigene Ordination – Musterstraße 1, 2460 Bruck an der Leitha</td></tr>
+            </table>
+        </div>
+    </div>
+</section>
 
-    <footer>
-        <p>&copy; 2026 Dr. Muster. Alle Rechte vorbehalten.</p>
-    </footer>
+<!-- ===== Bilder & Eindrücke ===== -->
+<section class="section section-alt" id="bilder">
+    <div class="section-inner">
+        <h2>Bilder &amp; Eindrücke</h2>
+        <div class="gallery">
+            <div class="tile placeholder"><span>Bild 1</span></div>
+            <div class="tile placeholder"><span>Bild 2</span></div>
+            <div class="tile placeholder"><span>Bild 3</span></div>
+            <div class="tile placeholder"><span>Bild 4</span></div>
+            <div class="tile placeholder"><span>Bild 5</span></div>
+            <div class="tile placeholder"><span>Bild 6</span></div>
+            <div class="tile placeholder"><span>Bild 7</span></div>
+            <div class="tile placeholder"><span>Bild 8</span></div>
+        </div>
+    </div>
+</section>
 
+<!-- ===== Kontakt / Footer ===== -->
+<footer class="site-footer" id="kontakt">
+    <div class="footer-inner">
+        <h2>Dr. Max Muster</h2>
+        <p class="footer-sub">Arzt für Allgemeinmedizin</p>
+        <div class="pulse-divider light" aria-hidden="true">
+            <svg viewBox="0 0 320 40" preserveAspectRatio="none">
+                <path d="M0 20 H90 L105 20 115 6 130 34 142 20 H320" fill="none" stroke="currentColor" stroke-width="2"/>
+            </svg>
+        </div>
+        <address>
+            Musterstraße 1, 2460 Bruck an der Leitha<br>
+            Alle Kassen &amp; privat
+        </address>
+        <a class="btn-call" href="tel:+432162123456">Jetzt anrufen: 02162 / 123 456</a>
+        <p class="footer-map">[Platzhalter: Google-Maps-Einbettung oder Link]</p>
+        <div class="footer-meta">
+            <p>© 2026 Dr. Max Muster</p>
+            <a href="#">Impressum &amp; Datenschutz [Platzhalter]</a>
+        </div>
+    </div>
+</footer>
+
+<script src="script.js"></script>
 </body>
 </html>
